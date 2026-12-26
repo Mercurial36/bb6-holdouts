@@ -24,3 +24,12 @@ step count nor the maximum over all earlier rounds.
 | 60000 | 707063 | 119886 | 94425262f616649bf258b678e1d5564dbe1f0be1c957036a84b1c9f4df11d7e9 |
 | 70000 | 824920 | 139916 | c9af70f4f623e4607f3ecd13a5c7e45f84971199eaf0c3290475676c063ad15f |
 | 80000 | 942777 | 159907 | c7a794ad2a1f2d4247e15e464a6a26a95ef2a913e26ab0423ec64fc75d89c2ad |
+| 90000 | 1060631 | 179884 | bb0421929811ac4f20a909d30310ac65d79f39f405c3feb841bc58c2be2c0877 |
+| 100000 | 1178488 | 199891 | 51d88c9721974e9d577a736bdd29874c26aa103d92cd73c42390769a0f9b2a33 |
+
+The run through round 100,000 completed without a failed guard. The last
+row gives a finite survival bound of **at least 2^199890 machine steps**
+by the [decrement accounting argument](README.md#translating-an-exponent-into-a-time-lower-bound).
+Only the first ten rounds were replayed directly on the raw transition table.
+The large run is a computational result using the accelerator, without a
+proof-assistant check of the implementation.

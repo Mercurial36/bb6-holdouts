@@ -17,7 +17,7 @@ of the new arguments, or priority claim is intended.
   copy of 1010 to a particular prefix. This is an infinite family of implications.
 * A four-block language guarantees safe completion of one round. A two-block
   example shows why induction on that language alone fails.
-* A guarded transducer checks a finite orbit using binary shifts and one
+* A guarded transducer checked 100,000 rounds using shifts and one
   bijective ternary integer. See [checkpoints](CHECKPOINTS.md) for results.
 
 Run with Node.js 24, no packages required.
@@ -80,7 +80,7 @@ finds w_8 = P d 1, with implicit zeros. For every completed round n >= 8,
 
 Proof. Evaluating f on P u leaves an extra 10 immediately before each block
 being processed, since 10 X = X 10 and 10 b = 100 10. The successive
-exponents after the eight blocks are 2, 4, 2, 4, 2, 4, 8, 16, followed by
+exponents after the first eight blocks are 2, 4, 2, 4, 2, 4, 8, 16, followed by
 6 after the final b (nine blocks in total). Each division emits b. Therefore
 
     10 f(P X^k u) = P X^k f^(6*2^k)(10 u).
